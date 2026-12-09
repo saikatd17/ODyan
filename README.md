@@ -16,10 +16,8 @@ If you use CODA (Computational Opinion Dynamics Architecture), or any substantia
 
 Please use the DOI associated with the specific version of CODA that you have used. Where relevant, also cite the associated research paper to acknowledge the conceptual and methodological contributions underlying the framework.
 
-Software citation:
+Software citation: Upcoming
 
-
-Research publication:
-
+Research publication: Upcoming
 
 Please retain the applicable copyright and licence notices when redistributing or modifying the software.
