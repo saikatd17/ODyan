@@ -7,6 +7,9 @@ The framework incorporates three opinion dynamics approaches: the Deffuant–Wei
 
 CODA supports computational experiments across multiple network topologies.
 
+# Topics
+opinion-dynamics · computational-social-science · agent-based-modeling · social-network-analysis · network-science · simulation · python  · collective-behavior · computational-modeling
+
 # Citation Policy
 
 If you use CODA (Computational Opinion Dynamics Architecture), or any substantial part of its implementation, in academic research, publications, reports, or other scholarly outputs, you are requested to cite the software and its associated research publication.
