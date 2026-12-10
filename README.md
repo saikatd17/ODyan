@@ -7,6 +7,27 @@ The framework incorporates three opinion dynamics approaches: the Deffuant–Wei
 
 CODA supports computational experiments across multiple network topologies.
 
+# Experimental Configuration and Random-Number Procedure
+The numerical experiments accompanying the research study use the following configuration:
+
+Number of agents: 200 (nominal network size)
+
+Network topologies: Erdős–Rényi (ER), Barabási–Albert (BA), Watts–Strogatz (WS), and Stochastic Block Model (SBM)
+
+CWIM sensitivity analysis: 240 parameter–network configurations
+
+Replications: 20 simulation runs per configuration
+
+Total CWIM sensitivity runs: 4,800
+
+Comparative benchmark: DW, HK and CWIM across four network topologies, with 20 runs per model–network combination
+
+Total benchmark runs: 240
+
+The implementation initializes the Python and NumPy pseudorandom-number generators using a global seed of 42. Network generation uses a fixed network seed of 42. Initial opinion profiles are generated from a uniform distribution over [0,1] during successive simulation runs. 
+
+The pseudorandom-number generator state advances as the notebook executes. Consequently, the sequence of generated initial conditions and stochastic interactions depends on the execution order. The archived CSV files provide the numerical outputs associated with the reported experiments.
+
 # Topics
 opinion-dynamics · computational-social-science · agent-based-modeling · social-network-analysis · network-science · simulation · python  · collective-behavior · computational-modeling
 
