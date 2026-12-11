@@ -1,0 +1,21 @@
+{
+    "Date": "2026-12-10 12:45:39",
+    "Notebook": "ODyanDemo4.0",
+    "Architecture": "CODA",
+    "RandomSeed": 42,
+    "Agents": 200,
+    "DW": {
+        "eps": 0.2,
+        "mu": 0.25
+    },
+    "HK": {
+        "eps": 0.2
+    },
+    "CWIM": {
+        "alpha": 0.25,
+        "gamma": 1.0,
+        "sigma": 0.15,
+        "eta": 2.0,
+        "centrality": "degree"
+    }
+}
