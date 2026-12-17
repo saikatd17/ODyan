@@ -37,7 +37,10 @@ If you use CODA (Computational Opinion Dynamics Architecture), or any substantia
 
 Please use the DOI associated with the specific version of CODA that you have used. Where relevant, also cite the associated research paper to acknowledge the conceptual and methodological contributions underlying the framework.
 
-Software citation: Upcoming
+Software citation: 
+Concept DOI (all versions): https://doi.org/10.5281/zenodo.25330400
+Version-specific DOI (v1.4.1): https://doi.org/10.5281/zenodo.25330401
+Das, S. (2026). ODyan: ODyan v1.4.1 – Initial Archived Version [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25330401
 
 Research publication: Upcoming
 
